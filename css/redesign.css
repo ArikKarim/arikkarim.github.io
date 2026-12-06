@@ -1299,6 +1299,9 @@ input:focus-visible + .slider {
 .ulr-prose h4 {
     font-style: italic;
 }
+.ulr-prose .roman-text {
+    font-style: normal;
+}
 
 .ulr-prose h3 {
     font-size: 1.1rem;
