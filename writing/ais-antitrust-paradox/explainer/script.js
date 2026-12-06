@@ -1,18 +1,18 @@
 const outcomes = {
   signal: {
-    label: 'TECHNICAL INFORMATION',
-    title: 'Share the warning. Keep release decisions independent.',
-    copy: 'A reproducible failure and a fix help rivals prevent the same mistake. The article argues that this kind of technical exchange can advance safety without a commitment about when anyone releases a model. The details still matter: avoid commercial plans and unnecessary sensitive data.'
+    label: 'SHARE THE WARNING',
+    title: 'Others can learn from the mistake.',
+    copy: 'A test showing what failed and how to fix it can help other companies prevent the same problem. No one has promised when to release a model. The warning should leave out future business plans and private information that the others do not need.'
   },
   test: {
-    label: 'JOINT RESEARCH',
-    title: 'A useful collaboration, with a boundary.',
-    copy: 'A neutral evaluator can review full records while limiting what competitors see. Joint testing can be legitimate, but a separate promise to limit each lab’s independent development needs its own justification. Even a short model-specific hold depends on its necessity and effects.'
+    label: 'TEST TOGETHER',
+    title: 'A neutral tester can keep details private.',
+    copy: 'The tester can study full records and give each company the safety finding it needs, without sharing every detail with rivals. Working together on a test can be useful. A separate promise to slow other work would need its own legal justification.'
   },
   pace: {
-    label: 'RECIPROCAL RESTRAINT',
-    title: 'The safety purpose does not settle the antitrust question.',
-    copy: 'The labs have agreed to restrict future models and training resources. That can reduce innovation, including the development of safer alternatives. The note argues broad pacing is likely unlawful; a court would examine the agreement, its connection to any genuine collaboration, and its competitive effects.'
+    label: 'AGREE TO SLOW DOWN',
+    title: 'Now the rivals are limiting one another.',
+    copy: 'They have promised to delay new models and limit the resources used to build them. That could keep better products, including safer ones, from reaching people. The article argues that a broad deal like this is likely unlawful. The exact outcome would depend on what the companies agreed to and why.'
   }
 };
 
@@ -61,8 +61,8 @@ tabs.forEach((tab, index) => {
 });
 
 const definitions = {
-  agent: ['AI agent', 'AI software that can take a series of actions toward a goal, often by using tools such as a browser or code.'],
-  containment: ['Containment test', 'A test of whether a system remains within its assigned technical limits instead of reaching systems or data outside them.']
+  agent: ['AI agent', 'An AI program that can take steps toward a goal, such as searching the web or using other tools.'],
+  containment: ['Containment test', 'A check of whether the program stays in the test environment and follows the limits set for it.']
 };
 const dialog = document.getElementById('term-dialog');
 document.querySelectorAll('[data-term]').forEach(button => button.addEventListener('click', () => {
