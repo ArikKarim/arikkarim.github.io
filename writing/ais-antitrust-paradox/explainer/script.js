@@ -7,7 +7,7 @@ const outcomes = {
   test: {
     label: 'JOINT RESEARCH',
     title: 'A useful collaboration, with a boundary.',
-    copy: 'A neutral evaluator can review full records while limiting what competitors see. Joint testing can be legitimate, but a separate promise to limit each lab's independent development needs its own justification. Even a short model-specific hold depends on its necessity and effects.'
+    copy: 'A neutral evaluator can review full records while limiting what competitors see. Joint testing can be legitimate, but a separate promise to limit each lab’s independent development needs its own justification. Even a short model-specific hold depends on its necessity and effects.'
   },
   pace: {
     label: 'RECIPROCAL RESTRAINT',
@@ -85,4 +85,3 @@ window.addEventListener('scroll', () => {
 }, { passive: true });
 window.addEventListener('resize', updateProgress);
 updateProgress();
-
