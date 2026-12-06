@@ -68,3 +68,40 @@
 @media(max-width:900px){.remix-page .hero-graphic{right:-230px;opacity:.25}.remix-page .intro,.remix-page .sources{grid-template-columns:1fr;gap:1.5rem}.remix-page .scenario-heading,.remix-page .rule-intro{display:block}.remix-page .scenario-heading>p,.remix-page .rule-intro p{max-width:650px;margin-top:1.3rem}.remix-page .policy-panel{grid-template-columns:1fr 2fr}}
 @media(max-width:650px){.remix-page .section-pad{padding:4rem 0}.remix-page .hero{min-height:570px}.remix-page .hero-inner{padding:4rem 0 6rem}.remix-page .hero h1{font-size:clamp(2.8rem,10vw,4rem);margin:3rem 0 2.5rem}.remix-page .hero-bottom{gap:1rem}.remix-page .hero-bottom p{font-size:.95rem}.remix-page a.round-link:not(.button){width:2.7rem;height:2.7rem}.remix-page .hero-index{padding:1rem 0;font-size:.6rem}.remix-page .hero-graphic{right:-335px;top:220px}.remix-page .intro h2,.remix-page .rule h2,.remix-page .policy h2,.remix-page .closing h2{font-size:clamp(2.2rem,8vw,3.4rem)}.remix-page .scenario h2{font-size:2.5rem}.remix-page .frame-top{padding:.8rem;font-size:.6rem}.remix-page .frame-question{display:block;padding:1.3rem}.remix-page .frame-tag{display:block;margin-bottom:1rem}.remix-page .choices{grid-template-columns:1fr}.remix-page .choice{min-height:auto;padding:1.2rem;border-right:0;border-bottom:1px solid var(--line);gap:.7rem}.remix-page .choice-arrow{display:none}.remix-page .choice-result{padding:1.2rem}.remix-page .result-grid{display:block}.remix-page .result-label{display:block;margin-bottom:.6rem}.remix-page .comparison{grid-template-columns:1fr}.remix-page .comparison-card{min-height:290px;padding:1.5rem}.remix-page .comparison-card.caution{border-left:0;border-top:1px solid var(--line)}.remix-page .rule-foot{gap:.8rem}.remix-page .policy-tabs{overflow-x:auto;white-space:nowrap}.remix-page .policy-tabs button{margin-right:1rem;padding-right:0}.remix-page .policy-tabs button span{font-size:.8rem}.remix-page .policy-panel{display:block;padding:2rem 0}.remix-page .panel-big{font-size:4rem;margin-bottom:1.3rem}.remix-page .sources dl{grid-template-columns:1fr;gap:.2rem}.remix-page .sources dd{margin-bottom:.8rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* A compact editorial opening and a diagram that previews the argument. */
+.remix-page .hero{min-height:0;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(270px,.82fr);gap:clamp(2rem,4vw,4.5rem);align-items:center;padding:3.25rem clamp(0px,3vw,3rem) 4.8rem}
+.remix-page .hero-inner{padding:0;min-width:0}
+.remix-page .hero h1{font-size:clamp(3rem,4.8vw,5rem);line-height:1.13;max-width:850px;margin:1.7rem 0 2rem}
+.remix-page .hero-bottom{align-items:center;max-width:660px}
+.remix-page .hero-bottom p{font-size:1.02rem;line-height:1.65;max-width:550px}
+.remix-page .hero-index{padding:.9rem clamp(0px,3vw,3rem)}
+.remix-page .hero-graphic{position:relative;inset:auto;width:100%;height:auto;opacity:1;pointer-events:auto;border:1px solid var(--line);background:var(--panel);align-self:center}
+.remix-page .diagram-heading{display:flex;align-items:center;padding:1rem 1.1rem;border-bottom:1px solid var(--line);font-size:.67rem;letter-spacing:.13em;font-weight:700;color:var(--muted)}
+.remix-page .diagram-incident{padding:1.7rem 1.4rem 1.4rem;text-align:center}
+.remix-page .diagram-incident span,.remix-page .diagram-options small{display:block;color:var(--muted);font-size:.64rem;letter-spacing:.12em;font-weight:700}
+.remix-page .diagram-incident strong{display:block;font-family:'Libre Baskerville',Georgia,serif;font-size:1.23rem;line-height:1.4;margin:.8rem 0 0}
+.remix-page .diagram-branch{height:2rem;position:relative;margin:0 25%}
+.remix-page .diagram-branch::before{content:'';position:absolute;top:0;left:50%;height:1rem;border-left:1px solid var(--link-color)}
+.remix-page .diagram-branch::after{content:'';position:absolute;top:1rem;left:0;width:100%;border-top:1px solid var(--link-color)}
+.remix-page .diagram-branch span{position:absolute;top:1rem;height:1rem;border-left:1px solid var(--link-color)}
+.remix-page .diagram-branch span:first-child{left:0}.remix-page .diagram-branch span:last-child{right:0}
+.remix-page .diagram-options{display:grid;grid-template-columns:1fr 1fr;gap:.55rem;padding:0 .8rem 1.1rem}
+.remix-page .diagram-options div{padding:1rem .7rem;border:1px solid var(--line);background:var(--background-color);text-align:center}
+.remix-page .diagram-options div:first-child{border-top:3px solid var(--link-color)}
+.remix-page .diagram-options div:last-child{border-top:3px solid var(--text-color)}
+.remix-page .diagram-options b{font-family:'Libre Baskerville',Georgia,serif;font-size:.92rem;display:block;margin-top:.5rem;line-height:1.3}
+.remix-page .diagram-caption{border-top:1px solid var(--line);padding:.85rem 1rem;color:var(--muted);font-size:.72rem;text-align:center}
+.remix-page .section-pad{padding-top:clamp(3.5rem,6vw,5.7rem);padding-bottom:clamp(3.5rem,6vw,5.7rem)}
+.remix-page .intro h2,.remix-page .rule h2,.remix-page .policy h2,.remix-page .closing h2{font-size:clamp(2.4rem,3.8vw,4rem);line-height:1.2}
+.remix-page .scenario h2{font-size:clamp(2.5rem,3.9vw,4rem)}
+.remix-page .choice{padding:1.5rem;min-height:220px;transition:background-color .2s ease,box-shadow .2s ease}
+.remix-page .choice strong{font-size:1rem}.remix-page .choice small{font-size:.91rem;line-height:1.55}
+.remix-page .choice[aria-pressed=true] .choice-letter{background:var(--link-color);border-color:var(--link-color);color:#fff}
+.remix-page .result-grid p{font-size:.95rem;line-height:1.6}
+.remix-page .comparison-card{min-height:300px}.remix-page .comparison-card:first-child{border-top:3px solid var(--link-color)}.remix-page .comparison-card.caution{border-top:3px solid var(--text-color)}
+.remix-page .comparison-card h3{font-size:clamp(1.4rem,2.1vw,1.9rem)}
+.remix-page .policy-tabs button{font-size:.8rem}.remix-page .policy-tabs button span{font-size:1rem}
+.remix-page :is(a,button,summary):focus-visible{outline:2px solid var(--link-color);outline-offset:3px}
+@media(max-width:950px){.remix-page .hero{grid-template-columns:1fr;gap:2rem}.remix-page .hero-graphic{max-width:540px}.remix-page .hero h1{max-width:780px}.remix-page .diagram-incident{padding:1.2rem}.remix-page .diagram-options{padding-bottom:.8rem}}
+@media(max-width:650px){.remix-page .hero{padding:2.7rem 0 4.8rem;gap:2.3rem}.remix-page .hero h1{font-size:clamp(2.6rem,10vw,3.5rem);margin:1.5rem 0 1.5rem}.remix-page .hero-bottom p{font-size:.96rem}.remix-page .hero-graphic{max-width:none}.remix-page .section-pad{padding:3.7rem 0}.remix-page .choice{min-height:0;padding:1.15rem}.remix-page .comparison-card.caution{border-left:0}.remix-page .frame-question p{font-size:1.25rem}.remix-page .scenario-heading{margin-bottom:1.8rem}}
