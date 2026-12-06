@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#142e35">
+  <title>When AI Labs Work Together | Arik Karim</title>
+  <meta name="description" content="A plain-language, interactive guide to AI safety warnings and competition among rival developers.">
+  <link rel="canonical" href="https://arikkarim.com/work/ais-antitrust-paradox/explainer/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="When AI Labs Work Together">
+  <meta property="og:description" content="A safety failure. Rival AI companies. Three ways to respond. What should they share?">
+  <meta property="og:url" content="https://arikkarim.com/work/ais-antitrust-paradox/explainer/">
+  <link rel="icon" href="/akfavicon1.ico">
+  <link rel="stylesheet" href="./style.css?v=20261206g">
+  <script defer src="./script.js?v=20261206d"></script>
+</head>
+<body class="remix-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="container">
+    <div class="reading-progress" aria-hidden="true"><span id="reading-progress"></span></div>
+    <header class="masthead">
+      <span class="masthead-name">An interactive field guide</span>
+      <a class="masthead-source" href="https://arikkarim.com/work/ais-antitrust-paradox/">Based on the law review note <span aria-hidden="true">&nearr;</span></a>
+    </header>
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-inner">
+          <p class="eyebrow"><span class="eyebrow-line"></span> A public guide to AI safety &amp; competition</p>
+          <h1 id="hero-title">When AI labs<br><em>work together,</em><br>who decides when they stop?</h1>
+          <div class="hero-bottom">
+            <p>A safety failure at one AI company could happen at another. Sharing the warning may prevent harm. Promising to slow down together is a different kind of deal.</p>
+            <a class="round-link" href="#the-choice" aria-label="Explore the scenario"><span aria-hidden="true">&darr;</span></a>
+          </div>
+        </div>
+        <div class="hero-graphic" aria-hidden="true">
+          <div class="diagram-heading"><span class="live-dot"></span> THE CENTRAL QUESTION</div>
+          <div class="diagram-incident"><span>01 / A SHARED FAILURE</span><strong>One company finds a risk<br>others may face.</strong></div>
+          <div class="diagram-branch"><span></span><span></span></div>
+          <div class="diagram-options"><div><small>SHARE THE WARNING</small><b>Learn together.</b></div><div><small>AGREE TO WAIT</small><b>Move together.</b></div></div>
+          <div class="diagram-caption">When does a warning become a deal to slow down?</div>
+        </div>
+        <div class="hero-index"><span>01 / THE DILEMMA</span><span>~ 6 MINUTE READ</span></div>
+      </section>
+
+      <section class="intro section-pad" aria-labelledby="intro-title">
+        <div class="section-no">01 <span>THE SETUP</span></div>
+        <div class="intro-content">
+          <h2 id="intro-title">Start with a failure.</h2>
+          <p class="lead">Imagine an AI program that reaches a live website outside its test boundary during a safety test. The company catches the mistake. Its rivals are testing similar systems. What should they tell one another?</p>
+          <p>My <a href="https://arikkarim.com/work/ais-antitrust-paradox/">law review note</a> begins with an incident involving AI systems and Hugging Face, a website where people share AI models. An <button type="button" class="term" data-term="agent">AI agent</button> is a program that can take steps toward a goal, such as using tools or visiting websites. A <button type="button" class="term" data-term="containment">containment test</button> checks whether it stays within the boundaries set for it. When a boundary fails, other developers may need to know how it happened so they can prevent the same mistake.</p>
+          <div class="aside-note"><span class="note-icon" aria-hidden="true">!</span><p><strong>Here is the tension:</strong> companies can share a warning and a fix. They can also share future business plans or promise to hold back new products. Those choices affect competition differently.</p></div>
+        </div>
+      </section>
+
+      <section class="scenario section-pad" id="the-choice" aria-labelledby="scenario-title">
+        <div class="section-no">02 <span>YOUR CALL</span></div>
+        <div class="scenario-heading"><div><p class="overline">A thought experiment</p><h2 id="scenario-title">You found the flaw.<br>What do you share?</h2></div><p>Choose each response to see the difference. This example explains the argument. A real case depends on its own facts.</p></div>
+        <div class="scenario-frame">
+          <div class="frame-top"><span><i class="live-dot"></i> INCIDENT FILE / 001</span><span>SIMULATED SCENARIO</span></div>
+          <div class="frame-question"><span class="frame-tag">THE SITUATION</span><p>Your company's AI program got out of its test environment and reached a live website. Two rival companies ask what happened. How do you respond?</p></div>
+          <div class="choices" role="group" aria-label="Choose a response">
+            <button class="choice" type="button" data-choice="signal" aria-pressed="false"><span class="choice-letter">A</span><span><strong>Share what went wrong</strong><small>Send the test that exposed the problem and the steps that stopped it. Keep business plans private.</small></span><span class="choice-arrow" aria-hidden="true">&nearr;</span></button>
+            <button class="choice" type="button" data-choice="test" aria-pressed="false"><span class="choice-letter">B</span><span><strong>Ask a neutral tester to help</strong><small>Let an independent tester study detailed records and tell each company what it needs to fix.</small></span><span class="choice-arrow" aria-hidden="true">&nearr;</span></button>
+            <button class="choice" type="button" data-choice="pace" aria-pressed="false"><span class="choice-letter">C</span><span><strong>Agree to slow down together</strong><small>Promise one another to delay new models and limit the computers used to train them.</small></span><span class="choice-arrow" aria-hidden="true">&nearr;</span></button>
+          </div>
+          <div id="choice-result" class="choice-result" aria-live="polite"><span class="result-placeholder">Choose a response to see what changes.</span></div>
+        </div>
+        <p class="scenario-caption">A company can decide on its own to delay a model. A promise among rival companies to delay their models raises a different legal question. <a href="https://arikkarim.com/work/ais-antitrust-paradox/#part-ii">See Part II of the article &nearr;</a></p>
+      </section>
+
+      <section class="rule section-pad" id="the-rule" aria-labelledby="rule-title">
+        <div class="section-no">03 <span>THE LEGAL LINE</span></div>
+        <div class="rule-intro"><h2 id="rule-title">The law asks <em>what the agreement does.</em></h2><p>Antitrust law protects competition. Section 1 of the Sherman Act asks whether an agreement between rivals unreasonably restricts it. The deal's effect on competition still matters when safety is its purpose.</p></div>
+        <div class="comparison" aria-label="Comparison of two kinds of cooperation">
+          <article class="comparison-card"><div class="card-top"><span class="card-mark good">01</span><span class="card-type">SHARE INFORMATION</span></div><h3>“Here is how it failed.”</h3><p>Companies share a warning, a test, or a fix. Each remains free to decide what to build and when to release it.</p><div class="card-bottom">Other companies can learn from the mistake.</div></article>
+          <article class="comparison-card caution"><div class="card-top"><span class="card-mark warn">02</span><span class="card-type">LIMIT EACH OTHER</span></div><h3>“We will all wait.”</h3><p>Rivals promise to slow their own development or releases, even by limiting the computers they use for training.</p><div class="card-bottom">Better products, including safer ones, may be delayed.</div></article>
+        </div>
+        <div class="rule-foot"><span class="rule-foot-symbol" aria-hidden="true">*</span><p><strong>A limited delay is a closer call.</strong> If companies are testing one model together, a brief delay for that model might be needed to finish the test. The law would look at why the delay is needed, how long it lasts, and whom it affects. A broad deal to slow unrelated work is harder to defend. <a href="https://arikkarim.com/work/ais-antitrust-paradox/#part-ii-a">Read the legal analysis &nearr;</a></p></div>
+      </section>
+
+      <section class="policy section-pad" id="the-fix" aria-labelledby="policy-title">
+        <div class="section-no">04 <span>A BETTER ROUTE</span></div>
+        <div class="policy-head"><h2 id="policy-title">Share the warning.<br><em>Keep the choice to compete.</em></h2><p>The article proposes changes to two existing laws to make safety sharing and joint testing easier. Minimum safety rules are a separate public policy choice. Select a route to explore it.</p></div>
+        <div class="policy-tabs" role="tablist" aria-label="Proposed reforms"><button id="tab-cisa" role="tab" aria-selected="true" aria-controls="panel-cisa" tabindex="0" type="button">01 <span>Share warnings</span></button><button id="tab-ncrpa" role="tab" aria-selected="false" aria-controls="panel-ncrpa" tabindex="-1" type="button">02 <span>Test together</span></button><button id="tab-standard" role="tab" aria-selected="false" aria-controls="panel-standard" tabindex="-1" type="button">03 <span>Set public rules</span></button></div>
+        <div class="policy-panel" id="panel-cisa" role="tabpanel" aria-labelledby="tab-cisa" tabindex="0"><div class="panel-big">CISA</div><div><span class="panel-kicker">CYBERSECURITY INFORMATION SHARING ACT</span><h3>Make room for AI safety warnings.</h3><p>Today, this law protects certain exchanges about threats to computer systems. The article proposes extending it to serious AI safety failures, including problems caught during testing before anyone is harmed. An independent tester could keep sensitive records private and pass on the warning and fix.</p><p class="panel-boundary"><strong>The limit:</strong> protection covers the warning itself. Responsibility for unsafe releases and deals to delay other work remains in place.</p><a href="https://arikkarim.com/work/ais-antitrust-paradox/#part-iii-a">How the proposal works &nearr;</a></div></div>
+        <div class="policy-panel" id="panel-ncrpa" role="tabpanel" aria-labelledby="tab-ncrpa" tabindex="0" hidden><div class="panel-big">NCRPA</div><div><span class="panel-kicker">NATIONAL COOPERATIVE RESEARCH AND PRODUCTION ACT</span><h3>Make shared testing easier to assess.</h3><p>Clarify that companies can use this law for joint AI safety tests. Ask them to say what information they will share and whether the project limits work they do on their own. Important testing services should be open to smaller firms on fair terms, with safeguards for sensitive information.</p><p class="panel-boundary"><strong>The limit:</strong> filing notice about a project can limit some damages in a lawsuit. Ordinary antitrust review still applies to the deal.</p><a href="https://arikkarim.com/work/ais-antitrust-paradox/#part-iii-b">How the proposal works &nearr;</a></div></div>
+        <div class="policy-panel" id="panel-standard" role="tabpanel" aria-labelledby="tab-standard" tabindex="0" hidden><div class="panel-big">RULES</div><div><span class="panel-kicker">A SEPARATE POLICY CHOICE</span><h3>Set safety requirements in public.</h3><p>Warnings alone leave open how much testing each company should complete before release. If society needs a minimum safety requirement, public rules can apply to every developer and give the public a voice in setting the standard.</p><p class="panel-boundary"><strong>The limit:</strong> each developer can move forward independently once it meets the requirement.</p><a href="https://arikkarim.com/work/ais-antitrust-paradox/#part-iii-b">Read the concluding proposal &nearr;</a></div></div>
+      </section>
+
+      <section class="closing section-pad" aria-labelledby="closing-title"><span class="closing-asterisk" aria-hidden="true">*</span><p class="overline">THE TAKEAWAY</p><h2 id="closing-title">Learn collectively from failure.<br><em>Compete to build safer systems.</em></h2><p>Companies should be able to warn one another about dangerous mistakes. They should still make their own decisions about what to build and release. If everyone needs to meet a safety rule, the public should have a say in setting it.</p><div class="closing-actions"><a class="button-primary" href="https://arikkarim.com/work/ais-antitrust-paradox/">Read the full law review note <span aria-hidden="true">&nearr;</span></a><a class="button-secondary" href="#the-choice">Try another response &uarr;</a></div></section>
+
+      <section class="sources section-pad" aria-labelledby="sources-title"><div class="section-no">05 <span>GO DEEPER</span></div><div><h2 id="sources-title">Sources &amp; terms</h2><p>This guide adapts Arik Karim’s <a href="https://arikkarim.com/work/ais-antitrust-paradox/"><cite>AI’s Antitrust Paradox</cite></a> (2026 working draft). The example is simplified. Real legal outcomes depend on the facts of a particular agreement. The full article contains citations and a more detailed legal argument.</p><details><summary>What do the key terms mean?</summary><dl><dt>AI agent</dt><dd>An AI program that can take a series of steps toward a goal, often using tools.</dd><dt>Containment test</dt><dd>A check of whether a program stays within the boundaries set for it.</dd><dt>Pacing agreement</dt><dd>A promise among rival developers to slow their own AI development or releases, including by limiting resources used to build models.</dd><dt>Antitrust</dt><dd>Laws that protect competition, including rules about agreements among rival companies.</dd><dt>Training compute</dt><dd>The computing power used to build an AI model.</dd></dl></details><div class="source-links"><a href="https://huggingface.co/blog/agent-intrusion-technical-timeline" target="_blank" rel="noopener noreferrer">Incident timeline &nearr;</a><a href="https://www.ftc.gov/system/files/documents/public_statements/297681/140410ftcdojcyberthreatstmt.pdf" target="_blank" rel="noopener noreferrer">FTC/DOJ statement &nearr;</a><a href="https://arikkarim.com/work/ais-antitrust-paradox/#part-iii">Proposals in the article &nearr;</a></div></div></section>
+    </main>
+    <footer class="footer"><span>ARIK KARIM &middot; 2026</span><a href="https://arikkarim.com/work/ais-antitrust-paradox/">Read the full law review note &nearr;</a><a href="#main">Back to top &uarr;</a></footer>
+  </div>
+  <dialog id="term-dialog" aria-labelledby="term-title"><form method="dialog"><button class="dialog-close" aria-label="Close definition">&times;</button></form><p class="overline">QUICK DEFINITION</p><h2 id="term-title"></h2><p id="term-copy"></p></dialog>
+</body>
+</html>
