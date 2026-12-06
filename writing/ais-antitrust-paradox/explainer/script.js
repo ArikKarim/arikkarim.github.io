@@ -2,12 +2,12 @@ const outcomes = {
   signal: {
     label: 'SHARE THE WARNING',
     title: 'Others can learn from the mistake.',
-    copy: 'A test showing what failed and how to fix it can help other companies prevent the same problem. No one has promised when to release a model. The warning should leave out future business plans and private information that the others do not need.'
+    copy: 'A test showing what failed and how to fix it can help other companies prevent the same problem. Each company still chooses when to release a model. The warning focuses on the safety issue while keeping future business plans and unnecessary private information confidential.'
   },
   test: {
     label: 'TEST TOGETHER',
     title: 'A neutral tester can keep details private.',
-    copy: 'The tester can study full records and give each company the safety finding it needs, without sharing every detail with rivals. Working together on a test can be useful. A separate promise to slow other work would need its own legal justification.'
+    copy: 'The tester can study full records and give each company the safety finding it needs, while keeping the full records private. Working together on a test can be useful. A separate promise to slow other work would need its own legal justification.'
   },
   pace: {
     label: 'AGREE TO SLOW DOWN',
