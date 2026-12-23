@@ -464,42 +464,18 @@ input:focus-visible + .slider {
 .error-actions {
     display: flex;
     flex-wrap: wrap;
-    gap: 1rem 1.75rem;
+    gap: 0.75rem;
     margin-top: 2.5rem;
 }
 
-.error-actions a {
-    display: inline-flex;
-    align-items: center;
+.error-actions .button {
     min-height: 2.75rem;
-    font-family: "Inter", sans-serif;
-    font-size: 0.68rem;
-    font-weight: 500;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
+    justify-content: center;
 }
 
-.error-home {
-    padding: 0 1.25rem;
-    border: 1px solid var(--text-color);
-    background: var(--text-color);
-    color: var(--background-color);
-}
-
-.error-home:hover,
-.error-home:focus-visible {
-    background: var(--accent-color);
-    border-color: var(--accent-color);
-    color: #fff;
-}
-
-.error-work {
-    border-bottom: 1px solid var(--border-color);
-}
-
-.error-work:hover,
-.error-work:focus-visible {
-    border-color: var(--accent-color);
+.error-actions .button:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
 }
 
 .error-image {
