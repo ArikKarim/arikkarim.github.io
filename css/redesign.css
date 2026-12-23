@@ -415,6 +415,10 @@ input:focus-visible + .slider {
     color: var(--footer-text-color);
 }
 
+.error-page .skip-link {
+    position: absolute;
+}
+
 .error-page .container {
     min-height: 100vh;
 }
@@ -423,12 +427,12 @@ input:focus-visible + .slider {
     display: grid;
     align-items: center;
     width: 100%;
-    padding: clamp(3.5rem, 7vw, 6.5rem) 0;
+    padding: clamp(2rem, 5svh, 5rem) 0;
 }
 
 .error-card {
     display: grid;
-    grid-template-columns: minmax(17rem, 0.72fr) minmax(24rem, 1.28fr);
+    grid-template-columns: minmax(17rem, 0.72fr) minmax(0, 1.28fr);
     align-items: center;
     gap: clamp(3rem, 7vw, 7rem);
     max-width: none;
@@ -448,6 +452,7 @@ input:focus-visible + .slider {
 }
 
 .error-card h2 {
+    text-wrap: balance;
     margin-bottom: 1.75rem;
     font-size: clamp(3rem, 5.6vw, 5.2rem);
     font-weight: 400;
@@ -611,19 +616,25 @@ input:focus-visible + .slider {
     }
 
     .content-page .container > main.error-main {
-        padding: 3.75rem 0 4.5rem;
+        padding: clamp(2rem, 5svh, 3.5rem) 0;
     }
 
     .error-card {
-        grid-template-columns: 1fr;
-        gap: 3.25rem;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 2rem;
     }
 
     .error-copy {
         max-width: 34rem;
     }
 
+    .error-actions {
+        margin-top: 1.5rem;
+    }
+
     .error-card h2 {
+        font-size: clamp(2.35rem, 12vw, 3rem);
+        margin-bottom: 1.25rem;
         max-width: 9ch;
     }
 }
