@@ -4,19 +4,43 @@ name: Deploy static site to Pages
 on:
   push:
     branches: [main]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
-  group: pages
+  group: pages-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Check site and preserve previously advertised routes
+        env:
+          PREVIOUS_REF: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          if [[ -n "$PREVIOUS_REF" && "$PREVIOUS_REF" != "0000000000000000000000000000000000000000" ]]; then
+            git cat-file -e "$PREVIOUS_REF^{commit}" 2>/dev/null || git fetch --no-tags --depth=1 origin "$PREVIOUS_REF"
+            git show "$PREVIOUS_REF:sitemap.xml" > "$RUNNER_TEMP/previous-sitemap.xml"
+            python3 .github/scripts/check_site.py --previous-sitemap "$RUNNER_TEMP/previous-sitemap.xml"
+          else
+            python3 .github/scripts/check_site.py
+          fi
+
   deploy:
+    needs: check
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
